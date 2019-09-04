@@ -35,5 +35,6 @@ So you've been cheated onto the SingaporeCSS pirate ship as a co-organiser. In c
 ## After the meetup
 
 - Engineers.SG will turn around the videos very fast, so you can update the website with the **meetup recap** in your own time, but ideally BEFORE the next one will be good. Refer to [SingaporeCSS website wiki](https://github.com/SingaporeCSS/singaporecss.github.io/wiki) for more details
+- Collect slide links (and any relevant links) from speakers, if available
 - Prepare the **newsletter** and send it. Newsletter is essentially the HTML & CSS news plus the recap link and speakers' slides
 - Do the **social medias** on Facebook and Twitter, if you want to, up to you
