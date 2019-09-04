@@ -20,6 +20,9 @@ So you've been cheated onto the SingaporeCSS pirate ship as a co-organiser. In c
         - Choose a new CSS colour of the month, details on past colours available on the [CSS colour tracker issue](https://github.com/SingaporeCSS/talk.css/issues/1)
         - Update the agenda slide with the month's talk titles
         - Add in any planned announcements
+    - Navigate slides via keyboard, space key or right arrow key to progress to next slide, left arrow key to move to previous slide
+    - Clicking the *Back* and *Next* anchor links at the bottom of the slide also works
+    - Currently buggy on mobile, troubleshooting WIP
 
 ## During the meetup
 
